@@ -1,0 +1,66 @@
+{
+  "network": {
+    "Isolation Forest": {
+      "precision": 0.9022556390977443,
+      "recall": 1.0,
+      "f1": 0.9486166007905138,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "flagged": 665,
+      "anomalies": 600,
+      "seconds": 0.46
+    },
+    "One Class SVM": {
+      "precision": 0.7518796992481203,
+      "recall": 1.0,
+      "f1": 0.8583690987124464,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "flagged": 798,
+      "anomalies": 600,
+      "seconds": 0.1
+    },
+    "Autoencoder (MLP)": {
+      "precision": 0.916030534351145,
+      "recall": 1.0,
+      "f1": 0.9561752988047809,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "flagged": 655,
+      "anomalies": 600,
+      "seconds": 1.03
+    }
+  },
+  "timeseries": {
+    "Isolation Forest": {
+      "precision": 0.8370786516853933,
+      "recall": 0.9933333333333333,
+      "f1": 0.9085365853658537,
+      "roc_auc": 0.9994526315789474,
+      "pr_auc": 0.9926803088744297,
+      "flagged": 178,
+      "anomalies": 150,
+      "seconds": 0.32
+    },
+    "One Class SVM": {
+      "precision": 0.7389162561576355,
+      "recall": 1.0,
+      "f1": 0.8498583569405099,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "flagged": 203,
+      "anomalies": 150,
+      "seconds": 0.03
+    },
+    "Autoencoder (MLP)": {
+      "precision": 0.8021390374331551,
+      "recall": 1.0,
+      "f1": 0.8902077151335311,
+      "roc_auc": 0.999995321637427,
+      "pr_auc": 0.9999122807017544,
+      "flagged": 187,
+      "anomalies": 150,
+      "seconds": 0.82
+    }
+  }
+}
